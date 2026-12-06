@@ -208,12 +208,12 @@ export default {
     },
     {
       referencia:
-        'Universidad Nacional de Colombia. (2012). Documento académico disponible en el repositorio institucional.',
+        'Universidad Distrital Francisco José de Caldas. (s. f.). Documento académico sobre agroecología y sostenibilidad rural. Revista Biografía.',
       link: '',
     },
     {
       referencia:
-        'Universidad Distrital Francisco José de Caldas. (s. f.). Documento académico sobre agroecología y sostenibilidad rural. Revista Biografía.',
+        'Universidad Nacional de Colombia. (2012). Documento académico disponible en el repositorio institucional.',
       link: '',
     },
   ],
@@ -253,18 +253,18 @@ export default {
       titulo: 'DISEÑO Y DESARROLLO DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: 'Julian Fernando Vanegas Vega',
+          nombre: 'Julián Fernando Vanegas Vega',
           cargo: 'Diseñador de contenidos',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Leonardo Castellanos Rodriguez',
+          nombre: 'Leonardo Castellanos Rodríguez',
           cargo: 'Desarrollador <i>full stack</i>',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Maria Alejandra Vera Briceño',
-          cargo: 'Animador y productor audiovisual',
+          nombre: 'María Alejandra Vera Briceño',
+          cargo: 'Animadora y productora audiovisual',
           centro: 'Centro Agroturístico - Regional Santander',
         },
       ],
@@ -273,13 +273,13 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: ' ',
-          cargo: 'Validador y vinculador de recursos educativos digitales',
+          nombre: 'Yineth Ibette González Quintero',
+          cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
           nombre: 'Sandra Liliana Cristancho Cruz',
-          cargo: 'Evaluador de contenidos inclusivos y accesibles',
+          cargo: 'Evaluadora de contenidos inclusivos y accesibles',
           centro: 'Centro Agroturístico - Regional Santander',
         },
       ],

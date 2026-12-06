@@ -61,7 +61,7 @@
             tr
               td #[b Abonos orgánicos]
               td Mejoran la fertilidad del suelo mediante el aporte de nutrientes esenciales y materia orgánica. Además, favorecen la actividad biológica del suelo, incrementan la capacidad de retención de humedad y contribuyen a mantener condiciones adecuadas para el desarrollo de las plantas y la sostenibilidad del sistema productivo.
-              td Gallinaza, estiércol bovino, humus de lombriz, bocashi y abonos verdes.
+              td Gallinaza, estiércol bovino, humus de lombriz, #[em bocashi] y abonos verdes.
 
             tr
               td #[b Compostajes]
@@ -71,7 +71,7 @@
             tr
               td #[b Biofertilizantes]
               td Favorecen procesos biológicos del suelo mediante la incorporación de microorganismos benéficos que ayudan en la transformación y disponibilidad de nutrientes para las plantas. Además, contribuyen al equilibrio biológico del suelo, fortalecen el desarrollo vegetal y promueven prácticas agrícolas sostenibles con menor impacto ambiental.
-              td Microorganismos de montaña, bokashi, lixiviados orgánicos y preparados microbiológicos.
+              td Microorganismos de montaña, bioles, lixiviados orgánicos y preparados microbiológicos.
 
             tr
               td #[b Material vegetal]
@@ -147,7 +147,7 @@
         p.mb-0 El mantenimiento de herramientas y equipos agrícolas es fundamental para garantizar su funcionamiento y prolongar su vida útil. Las herramientas en buen estado permiten realizar las labores agrícolas de manera más eficiente y segura.
           br
           br
-          | El mantenimiento básico incluye limpieza, secado, afilado, lubricación y almacenamiento adecuado de los implementos utilizados en el trabajo agrícola. Estas prácticas ayudan a prevenir daños y disminuyen riesgos durante las actividades productivas
+          | El mantenimiento básico incluye limpieza, secado, afilado, lubricación y almacenamiento adecuado de los implementos utilizados en el trabajo agrícola. Estas prácticas ayudan a prevenir daños y disminuyen riesgos durante las actividades productivas.
 
     .titulo-sexto.color-acento-contenido(data-aos='fade-right')
       h5 Tabla 9.

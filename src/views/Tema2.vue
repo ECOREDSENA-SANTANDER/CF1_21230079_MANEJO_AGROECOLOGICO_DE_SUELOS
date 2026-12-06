@@ -74,7 +74,7 @@
             h3.bg02.py-1.w-card-text Elementos del territorio y su representación
 
     p El territorio está conformado por diferentes componentes naturales, sociales y productivos que pueden representarse mediante mapas comunitarios. La representación gráfica del territorio permite organizar información relacionada con los recursos naturales, actividades agrícolas y dinámicas comunitarias.
-    p a) Entre los elementos que pueden representarse se encuentran las fuentes hídricas, áreas de cultivo, bosques, caminos, viviendas, zonas de riesgo y espacios comunitarios.
+    p Entre los elementos que pueden representarse se encuentran las fuentes hídricas, áreas de cultivo, bosques, caminos, viviendas, zonas de riesgo y espacios comunitarios.
 
     .row.justify-content-center.align-items-center.mb-2(data-aos="zoom-in-left")
         .col-lg-8.mb-3
@@ -111,7 +111,7 @@
         .col-lg-4.col-8.col-md-7
           img(src="@/assets/curso/temas/t2/img04.png")
 
-    p b) Beneficios de la representación territorial
+    p Beneficios de la representación territorial
     p #[b • Organiza la información del territorio:] permite recopilar y representar de forma clara las características ambientales, sociales y productivas de la comunidad.
     p #[b • Facilita el análisis de recursos disponibles:] ayuda a identificar recursos naturales y productivos para su aprovechamiento sostenible. 
     p #[b • Permite identificar problemáticas ambientales:] favorece el reconocimiento de situaciones que afectan el equilibrio ambiental y la producción. 
@@ -221,13 +221,13 @@
 
             tr
               td #[b Gestión comunitaria]
-              td Promueve la participación activa de las comunidades en procesos de análisis, organización y toma de decisiones relacionados con el territorio y las actividades productivas. Facilita el trabajo colectivo, el intercambio de conocimientos y la construcción de acuerdos orientados al desarrollo sostenible y al fortalecimiento comunitario.
+              td Promueve la participación activa de las comunidades en procesos de análisis, organización y toma de decisiones relacionadas con el territorio y las actividades productivas. Facilita el trabajo colectivo, el intercambio de conocimientos y la construcción de acuerdos orientados al desarrollo sostenible y al fortalecimiento comunitario.
 
             tr
               td #[b Educación agroecológica]
               td Favorece la comprensión integral del territorio, sus recursos y dinámicas ambientales, sociales y productivas. A través de herramientas participativas, fortalece procesos de aprendizaje relacionados con la agroecología, la conservación ambiental y el reconocimiento de saberes campesinos, promoviendo prácticas sostenibles y responsables dentro de los sistemas agrícolas.
 
-    p La cartografía social fortalece la agroecología al permitir un análisis integral del territorio y de las relaciones entre recursos naturales, actividades productivas y dinámicas comunitarias. Además, promueve la participación y el intercambio de saberes locales, favorece el manejo sostenible de los recursos naturales, e identifica potencialidades y necesidades del territorio. También apoya la planificación y la toma de decisiones comunitarias orientadas al desarrollo sostenible y al fortalecimiento de los sistemas agroecológicos.
+    p La cartografía social fortalece la agroecología al permitir un análisis integral del territorio y de las relaciones entre recursos naturales, actividades productivas y dinámicas comunitarias. Además, promueve la participación y el intercambio de saberes locales, favorece el manejo sostenible de los recursos naturales e identifica potencialidades y necesidades del territorio. También apoya la planificación y la toma de decisiones comunitarias orientadas al desarrollo sostenible y al fortalecimiento de los sistemas agroecológicos.
 
 
 

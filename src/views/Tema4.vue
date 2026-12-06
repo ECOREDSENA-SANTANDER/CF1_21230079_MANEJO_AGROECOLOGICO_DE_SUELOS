@@ -141,7 +141,7 @@
         .col-sm-12.col-lg-7
           .d-flex.align-items-center
             img.w-card-icon(src="@/assets/curso/temas/t1/ico.svg")
-            h3.bg02.py-1.w-card-text Importancia del suelo en la productividad agrícola
+            h3.bg02.py-1.w-card-text Factores que afectan el suelo
     P El suelo puede deteriorarse por causas naturales y actividades humanas que afectan su fertilidad, productividad y equilibrio ambiental.
 
     .row.justify-content-center.mb-3(data-aos="zoom-in-left")

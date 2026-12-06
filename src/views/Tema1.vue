@@ -118,23 +118,23 @@
           ul.lista-ul--color
             li.d-flex
               i.fas.fa-angle-right2
-              | Permite reconocer las condiciones del territorio. 
+              | Disminuye procesos de erosión. 
 
             li.d-flex
               i.fas.fa-angle-right2
-              | Favorece prácticas agrícolas sostenibles. 
+              | Favorece la conservación del agua.  
 
             li.d-flex
               i.fas.fa-angle-right2
-              | Contribuye a la conservación de recursos naturales. 
+              | Aporta materia orgánica al suelo. 
  
             li.d-flex
               i.fas.fa-angle-right2
-              | Fortalece el conocimiento del sistema productivo. 
+              | Protege la biodiversidad. 
 
             li.d-flex
               i.fas.fa-angle-right2
-              | Promueve el equilibrio entre producción y ambiente. 
+              | Mejora las condiciones ambientales del cultivo. 
 
       .row.justify-content-start.mb-4(data-aos="zoom-in-left")
         .col-sm-12.col-lg-7
@@ -305,7 +305,7 @@ export default {
       },
       {
         titulo: 'Agua',
-        texto: 'Recurso esencial para las actividades agrícolas',
+        texto: 'Recurso esencial para las actividades agrícolas.',
         imagen: '@/assets/curso/temas/t1/3.png',
       },
       {
