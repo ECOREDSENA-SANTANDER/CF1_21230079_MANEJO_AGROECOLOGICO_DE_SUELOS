@@ -689,9 +689,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Ha demostrado un adecuado dominio de los conceptos relacionados con el reconocimiento agroecológico del entorno y del suelo.',
+            'Ha superado la actividad y demuestra sólidos conocimientos sobre el reconocimiento agroecológico del entorno y del suelo. ',
           mensaje_incorrecto:
-            'Le recomendamos revisar nuevamente los contenidos del componente formativo relacionados con el reconocimiento agroecológico del entorno y del suelo.',
+            'No ha superado la actividad. Se recomienda volver a revisar el componente formativo e intentar nuevamente la actividad didáctica. ',
         },
       ],
       mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',

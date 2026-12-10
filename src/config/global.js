@@ -179,42 +179,26 @@ export default {
     {
       referencia:
         'Ciencias sin Límites. (s. f.). Estrategias para el uso eficiente de recursos en la agricultura.',
-      link: '',
     },
     {
       referencia:
         'Jacto. (2024, 16 de julio). Cultivos. Blog Latinoamérica Jacto.',
-      link: '',
     },
     {
       referencia:
         'Pulido Arredondo, L. J. (2026, 17 de febrero). Política pública de agroecología en Colombia: logros, aprendizajes y desafíos. Heinrich Böll Stiftung.',
-      link: '',
-    },
-    {
-      referencia:
-        'Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO). (2022). Experiencias de transición agroecológica en Colombia.',
-      link: '',
     },
     {
       referencia:
         'Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO). (s. f.). ¿Qué es la agroecología?',
-      link: '',
     },
     {
       referencia:
         'Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO). (2021). El estado de los recursos de tierras y aguas del mundo para la alimentación y la agricultura: sistemas al límite.',
-      link: '',
     },
     {
       referencia:
-        'Universidad Distrital Francisco José de Caldas. (s. f.). Documento académico sobre agroecología y sostenibilidad rural. Revista Biografía.',
-      link: '',
-    },
-    {
-      referencia:
-        'Universidad Nacional de Colombia. (2012). Documento académico disponible en el repositorio institucional.',
-      link: '',
+        'Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO). (2022). Experiencias de transición agroecológica en Colombia.',
     },
   ],
   creditos: [
