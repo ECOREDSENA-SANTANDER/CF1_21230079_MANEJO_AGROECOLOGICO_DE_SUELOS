@@ -22,7 +22,7 @@
       span Recursos agrícolas
     img.mb-3(src='@/assets/curso/temas/t3/fig1.svg', alt='Representa la articulación de diferentes componentes del sistema productivo, incluyendo agricultura, ganadería, economía, tecnología agraria, historia e integrantes.')
 
-    p El conocimiento y manejo adecuado de estos recursos favorece la eficiencia de las actividades agrícolas, contribuye a la seguridad durante el trabajo y promueve prácticas sostenibles acordes con los principios de la agroecología. Asimismo, permite optimizar el uso de materiales y fortalecer los procesos productivos en el territorio.
+  
 
     .row.justify-content-start.mb-4(data-aos="zoom-in-left")
         .col-sm-12.col-lg-7
