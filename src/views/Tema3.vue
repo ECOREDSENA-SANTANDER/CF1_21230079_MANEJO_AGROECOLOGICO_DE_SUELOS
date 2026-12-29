@@ -243,7 +243,7 @@
             figure
               img(src='@/assets/curso/temas/t3/05.png', alt='')
 
-    h4.bg03.p-2.col-lg-4.mb-4 b) Buenas Prácticas Agrícolas (BPA)
+    h4.bg03.p-2.col-lg-4.mb-4 b) buenas Prácticas Agrícolas (BPA)
     p Las Buenas Prácticas Agrícolas (BPA) son un conjunto de procedimientos orientados a garantizar una producción agrícola segura, eficiente y sostenible. Su aplicación contribuye a la protección de la salud humana, la conservación de los recursos naturales y el mejoramiento de la calidad de los procesos productivos.
     
     .tarjeta.bgslyder2.p-4.mb-4(data-aos="zoom-in-left")

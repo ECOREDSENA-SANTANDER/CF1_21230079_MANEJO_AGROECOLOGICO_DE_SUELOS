@@ -178,14 +178,6 @@ export default {
   referencias: [
     {
       referencia:
-        'Ciencias sin Límites. (s. f.). Estrategias para el uso eficiente de recursos en la agricultura.',
-    },
-    {
-      referencia:
-        'Jacto. (2024, 16 de julio). Cultivos. Blog Latinoamérica Jacto.',
-    },
-    {
-      referencia:
         'Pulido Arredondo, L. J. (2026, 17 de febrero). Política pública de agroecología en Colombia: logros, aprendizajes y desafíos. Heinrich Böll Stiftung.',
     },
     {
@@ -222,7 +214,7 @@ export default {
       titulo: 'CONTENIDO INSTRUCCIONAL',
       autores: [
         {
-          nombre: 'Andrés Javier Pacheco Wandurraga ',
+          nombre: 'Andrés Javier Pacheco Wandurraga',
           cargo: 'Experto temático',
           centro: 'Centro Agroturístico - Regional Santander',
         },
